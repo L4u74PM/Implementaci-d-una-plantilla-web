@@ -1,29 +1,53 @@
-<section id="inicio" class="bg-[url('/imatges/video-game-resident-evil-raccoon-city-facebook-cover.jpg')] bg-no-repeat bg-cover p-20">
+<section id="inicio" class="relative overflow-hidden bg-zinc-950 p-6 sm:p-20">
+  <picture class="absolute inset-0" aria-hidden="true">
+    <source
+      type="image/avif"
+      srcset="/imatges/video-game-resident-evil-raccoon-city-facebook-cover.avif"
+    >
+    <img
+      class="h-full w-full object-cover opacity-50"
+      src="/imatges/video-game-resident-evil-raccoon-city-facebook-cover.jpg"
+      alt=""
+      fetchpriority="high"
+      decoding="async"
+    >
+  </picture>
 
-  <h1 class="text-3xl md:text-5xl font-bold text-white text-center"> Resident Evil </h1>
+  <div class="absolute inset-0 bg-zinc-950/40" aria-hidden="true"></div>
+  <div class="relative z-10">
+    <h1 class="text-center text-3xl font-bold text-white md:text-5xl">Resident Evil</h1>
 
-  <p class="text-white mt-4 max-w-xl mx-auto text-base">Guías de los videojuegos, fichas de personajes y toda la cronología.</p>
+    <p class="mx-auto mt-4 max-w-xl text-base text-white">Guías de los videojuegos, fichas de personajes y toda la cronología.</p>
 
-  <div class="mt-8 flex justify-center gap-4">
-    <a routerLink="/personajes" class="bg-red-600 hover:bg-red-700 text-white font-medium px-5 py-2.5 rounded">Ver Personajes</a>
-    <a routerLink="/videojuegos" class="bg-red-600 hover:bg-red-700 text-white font-medium px-5 py-2.5 rounded">Juegos</a>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a routerLink="/personajes" class="rounded bg-red-600 px-5 py-2.5 font-medium text-white hover:bg-red-700">Ver personajes</a>
+      <a routerLink="/videojuegos" class="rounded bg-red-600 px-5 py-2.5 font-medium text-white hover:bg-red-700">Juegos</a>
+    </div>
   </div>
-
 
 </section>
 <div>
-  <h2 class="m-5 text-1xl font-bold text-white ">Tráiler pelicula </h2>
-  <video class="m-auto p-3" controls preload="none" poster="/imatges/maxresdefault.jpg" width="640" height="360">
-    <source src="/video/Resident%20Evil%20_%20Nuevo%20Tráiler.mp4" type="video/mp4">
-    <source src="/video/Resident%20Evil%20_%20Nuevo%20Tráiler.webm" type="video/webm">
-    <track  kind="captions" src="/video/Resident%20Evil%20_%20Nuevo%20Tráiler.vtt" srclang="es" label="Español" default>
- El teu navegador no admet vídeos HTML5.</video>
+  <h2 class="m-5 text-xl font-bold text-white">Tráiler de Resident Evil</h2>
+  <video
+    #trailer
+    class="m-auto block h-auto max-w-full p-3"
+    controls
+    preload="none"
+    playsinline
+    poster="/imatges/maxresdefault.jpg"
+    width="640"
+    height="360"
+    aria-label="Tráiler de Resident Evil con subtítulos en español"
+  >
+    <source data-src="/video/Resident%20Evil%20_%20Nuevo%20Tr%C3%A1iler.mp4" type="video/mp4">
+    <source data-src="/video/Resident%20Evil%20_%20Nuevo%20Tr%C3%A1iler.webm" type="video/webm">
+    <track kind="captions" src="/video/Resident%20Evil%20_%20Nuevo%20Tr%C3%A1iler.vtt" srclang="es" label="Español" default>
+    El teu navegador no admet vídeos HTML5.
+  </video>
 
-    <audio  class="m-auto p-3" controls>
-    <source src="/audio/Marilyn Manson - Resident Evil - Theme .mp3" type="audio/mpeg">
-    <source src="/audio/Marilyn Manson - Resident Evil - Theme .ogg" type="audio/ogg">
+  <audio class="m-auto block max-w-full p-3" controls preload="none" aria-label="Tema musical de Resident Evil">
+    <source src="/audio/Marilyn%20Manson%20-%20Resident%20Evil%20-%20Theme%20.mp3" type="audio/mpeg">
+    <source src="/audio/Marilyn%20Manson%20-%20Resident%20Evil%20-%20Theme%20.ogg" type="audio/ogg">
     El teu navegador no admet àudio HTML5.
-    </audio>
+  </audio>
 </div>
-
-

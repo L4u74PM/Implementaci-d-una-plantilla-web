@@ -17,6 +17,7 @@ export class CharactersComponent {
           affiliation: 'S.T.A.R.S.',
           bio: 'Miembro del equipo Alfa de S.T.A.R.S. y superviviente de la Mansión Spencer y de Némesis.',
           imatge: '/imatges/characters/Jill_Valentine_RE3R.png',
+          imatgeWebp: '/imatges/webp/Jill_Valentine_RE3R.webp',
           status: 'Vivo'
         },
         {
@@ -26,6 +27,7 @@ export class CharactersComponent {
           affiliation: 'S.T.A.R.S.',
           bio: 'Ex-miembro de S.T.A.R.S. y fundador de la B.S.A.A., dedicado a combatir el bioterrorismo.',
           imatge: '/imatges/characters/Chris_Redfield_RE5.png',
+          imatgeWebp: '/imatges/webp/Chris_Redfield_RE5.webp',
           status: 'Vivo'
         },
         {
@@ -35,6 +37,7 @@ export class CharactersComponent {
           affiliation: 'Superviviente',
           bio: 'Hermana de Chris Redfield. Llegó a Raccoon City buscándolo y logró escapar con Sherry Birkin.',
           imatge: '/imatges/characters/Claire_Redfield.png',
+          imatgeWebp: '/imatges/webp/Claire_Redfield.webp',
           status: 'Vivo'
         },
         {
@@ -44,6 +47,7 @@ export class CharactersComponent {
           affiliation: 'Superviviente',
           bio: 'Sobrevivió a su primer día como policía en Raccoon City y fue reclutado como agente federal.',
           imatge: '/imatges/characters/Leon_Kennedy_RE9.png',
+          imatgeWebp: '/imatges/webp/Leon_Kennedy_RE9.webp',
           status: 'Vivo'
         },
         {
@@ -53,6 +57,7 @@ export class CharactersComponent {
           affiliation: 'Agente',
           bio: 'Misteriosa espía con motivos ocultos, contratada a menudo para robar muestras de virus.',
           imatge: '/imatges/characters/Ada_Wong_RE4R.png',
+          imatgeWebp: '/imatges/webp/Ada_Wong_RE4R.webp',
           status: 'Vivo'
         },
         {
@@ -71,6 +76,7 @@ export class CharactersComponent {
           affiliation: 'Umbrella',
           bio: 'Traidor infiltrado en la policía que buscó la evolución forzada mediante virus biológicos.',
           imatge: '/imatges/characters/Albert_Wesker.png',
+          imatgeWebp: '/imatges/webp/Albert_Wesker.webp',
           status: 'Fallecido'
         },
         {
@@ -80,6 +86,7 @@ export class CharactersComponent {
           affiliation: 'Civil',
           bio: 'Secuestrada por el culto de Los Iluminados en España y rescatada por Leon S. Kennedy.',
           imatge: '/imatges/characters/Ashley-RE4-Render.png',
+          imatgeWebp: '/imatges/webp/Ashley-RE4-Render.webp',
           status: 'Vivo'
         },
         {
@@ -89,6 +96,7 @@ export class CharactersComponent {
           affiliation: 'Superviviente',
           bio: 'Hija de William Birkin. Portadora de anticuerpos del Virus G tras sobrevivir en Raccoon City.',
           imatge: '/imatges/characters/Sherry_Birkin_RER.png',
+          imatgeWebp: '/imatges/webp/Sherry_Birkin_RER.webp',
           status: 'Vivo'
         },
         {
@@ -98,6 +106,7 @@ export class CharactersComponent {
           affiliation: 'B.S.A.A.',
           bio: 'Compañera de Chris Redfield en Kijuju durante la misión para detener el virus Uroboros.',
           imatge: '/imatges/characters/929198_20080820_screen010.png',
+          imatgeWebp: '/imatges/webp/929198_20080820_screen010.webp',
           status: 'Vivo'
         }
       ];
